@@ -5,7 +5,7 @@
     "signals": 5
   },
   "_meta": {
-    "eod_report": "2026-12-06",
+    "eod_report": "2026-12-16",
     "morning_report": "2026-12-15"
   },
   "2026-11-16": {
@@ -29,6 +29,11 @@
     "signals": 1
   },
   "2026-12-14": {
+    "wins": 0,
+    "losses": 1,
+    "signals": 1
+  },
+  "2026-12-16": {
     "wins": 0,
     "losses": 1,
     "signals": 1
